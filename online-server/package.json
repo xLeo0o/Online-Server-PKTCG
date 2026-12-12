@@ -1,0 +1,13 @@
+{
+  "name": "prismac-tcg-online-server",
+  "version": "1.0.0",
+  "description": "Servidor WebSocket leve para Duelos PvP, Trocas, Mundo Online (5x30) e Espectador do Pokemon TCG RPG",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}
